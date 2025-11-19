@@ -1,0 +1,184 @@
+{
+  "about": {
+    "name": "Vlad",
+    "title": "Full Stack Developer & AI Enthusiast",
+    "bio": "Passionate software engineer with expertise in building modern web applications and AI-powered solutions. I love creating elegant, scalable systems that solve real-world problems. When I'm not coding, you'll find me exploring the latest in AI/ML technologies or contributing to open-source projects.",
+    "email": "vlad@example.com",
+    "location": "San Francisco, CA",
+    "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Vlad",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "Node.js",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB",
+      "AWS",
+      "Machine Learning",
+      "TensorFlow",
+      "LangChain"
+    ],
+    "interests": [
+      "Artificial Intelligence",
+      "Web Development",
+      "Open Source",
+      "Cloud Architecture",
+      "Developer Tools",
+      "Tech Innovation"
+    ]
+  },
+  "projects": [
+    {
+      "id": "ecommerce-platform",
+      "title": "E-Commerce Platform",
+      "description": "A full-stack e-commerce platform with real-time inventory management, payment processing, and admin dashboard. Built with React, Node.js, and PostgreSQL.",
+      "technologies": ["React", "Node.js", "PostgreSQL", "Stripe", "Redis"],
+      "github_url": "https://github.com/vlad/ecommerce-platform",
+      "live_url": "https://demo-ecommerce.vercel.app",
+      "image_url": "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80",
+      "category": "Full Stack",
+      "featured": true
+    },
+    {
+      "id": "task-manager",
+      "title": "Collaborative Task Manager",
+      "description": "Real-time task management application with team collaboration features, drag-and-drop interface, and notification system.",
+      "technologies": ["React", "FastAPI", "WebSockets", "MongoDB"],
+      "github_url": "https://github.com/vlad/task-manager",
+      "live_url": "https://task-manager-demo.vercel.app",
+      "image_url": "https://images.unsplash.com/photo-1540350394557-8d14678e7f91?w=800&q=80",
+      "category": "Full Stack",
+      "featured": true
+    },
+    {
+      "id": "weather-dashboard",
+      "title": "Weather Dashboard",
+      "description": "Beautiful weather dashboard with location-based forecasts, interactive maps, and historical data visualization.",
+      "technologies": ["React", "D3.js", "OpenWeather API", "Tailwind CSS"],
+      "github_url": "https://github.com/vlad/weather-dashboard",
+      "live_url": "https://weather-dashboard-vlad.vercel.app",
+      "image_url": "https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800&q=80",
+      "category": "Frontend",
+      "featured": false
+    },
+    {
+      "id": "social-analytics",
+      "title": "Social Media Analytics",
+      "description": "Analytics platform for social media insights with sentiment analysis, engagement metrics, and automated reporting.",
+      "technologies": ["Python", "FastAPI", "React", "Pandas", "Chart.js"],
+      "github_url": "https://github.com/vlad/social-analytics",
+      "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      "category": "Data Science",
+      "featured": false
+    }
+  ],
+  "ai_builds": [
+    {
+      "id": "chatbot-assistant",
+      "title": "AI Chatbot Assistant",
+      "description": "Intelligent chatbot powered by GPT-4 with custom training data, context awareness, and multi-language support. Integrates with Slack and Discord.",
+      "technologies": ["Python", "LangChain", "OpenAI API", "FastAPI", "Redis"],
+      "github_url": "https://github.com/vlad/ai-chatbot",
+      "live_url": "https://chatbot-demo.vercel.app",
+      "image_url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&q=80",
+      "category": "AI/ML",
+      "featured": true
+    },
+    {
+      "id": "image-generator",
+      "title": "AI Image Generator",
+      "description": "Text-to-image generator using Stable Diffusion with custom fine-tuning, style transfer, and batch processing capabilities.",
+      "technologies": ["Python", "Stable Diffusion", "PyTorch", "FastAPI", "React"],
+      "github_url": "https://github.com/vlad/ai-image-gen",
+      "live_url": "https://ai-images-vlad.vercel.app",
+      "image_url": "https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=800&q=80",
+      "category": "AI/ML",
+      "featured": true
+    },
+    {
+      "id": "code-reviewer",
+      "title": "AI Code Reviewer",
+      "description": "Automated code review tool using AI to detect bugs, suggest improvements, and ensure code quality standards.",
+      "technologies": ["Python", "OpenAI API", "GitHub API", "FastAPI"],
+      "github_url": "https://github.com/vlad/ai-code-reviewer",
+      "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80",
+      "category": "AI/ML",
+      "featured": false
+    },
+    {
+      "id": "voice-assistant",
+      "title": "Voice-Activated Assistant",
+      "description": "Smart voice assistant with natural language understanding, task automation, and smart home integration.",
+      "technologies": ["Python", "Whisper", "GPT-4", "TTS", "MQTT"],
+      "github_url": "https://github.com/vlad/voice-assistant",
+      "image_url": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=800&q=80",
+      "category": "AI/ML",
+      "featured": false
+    }
+  ],
+  "linkedin_highlights": [
+    {
+      "title": "Senior Full Stack Developer",
+      "company": "TechCorp Inc.",
+      "date": "2022 - Present",
+      "description": "Leading development of enterprise-scale web applications serving 1M+ users. Architected microservices infrastructure reducing deployment time by 60%."
+    },
+    {
+      "title": "Software Engineer",
+      "company": "StartupXYZ",
+      "date": "2020 - 2022",
+      "description": "Built core features for SaaS platform from ground up. Implemented real-time collaboration features and payment processing system."
+    },
+    {
+      "title": "Junior Developer",
+      "company": "Digital Agency",
+      "date": "2019 - 2020",
+      "description": "Developed responsive web applications for clients across various industries. Worked with React, Node.js, and cloud deployment."
+    },
+    {
+      "title": "Speaker at AI/ML Conference 2023",
+      "company": "Tech Conference",
+      "date": "2023",
+      "description": "Presented on 'Building Production-Ready AI Applications' to audience of 500+ developers."
+    }
+  ],
+  "github_repos": [
+    {
+      "name": "awesome-fastapi-templates",
+      "description": "Collection of production-ready FastAPI templates and boilerplates",
+      "stars": 1250,
+      "language": "Python",
+      "url": "https://github.com/vlad/awesome-fastapi-templates"
+    },
+    {
+      "name": "react-component-library",
+      "description": "Reusable React components with TypeScript and Storybook",
+      "stars": 856,
+      "language": "TypeScript",
+      "url": "https://github.com/vlad/react-component-library"
+    },
+    {
+      "name": "ai-prompts-collection",
+      "description": "Curated collection of effective AI prompts for various use cases",
+      "stars": 2340,
+      "language": "Markdown",
+      "url": "https://github.com/vlad/ai-prompts-collection"
+    },
+    {
+      "name": "docker-dev-environments",
+      "description": "Docker configurations for common development environments",
+      "stars": 432,
+      "language": "Dockerfile",
+      "url": "https://github.com/vlad/docker-dev-environments"
+    },
+    {
+      "name": "fullstack-testing-guide",
+      "description": "Comprehensive guide to testing modern web applications",
+      "stars": 678,
+      "language": "JavaScript",
+      "url": "https://github.com/vlad/fullstack-testing-guide"
+    }
+  ]
+}
